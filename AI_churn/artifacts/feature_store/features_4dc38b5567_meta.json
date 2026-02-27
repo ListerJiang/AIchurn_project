@@ -1,0 +1,34 @@
+{
+  "snapshot_date": "2026-02-23",
+  "columns": [
+    "customer_id",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "y",
+    "snapshot_date"
+  ],
+  "n_rows": 7043,
+  "data_source": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+  "canonical_keys": [
+    "customer_id",
+    "snapshot_date"
+  ],
+  "label_col": "y"
+}
